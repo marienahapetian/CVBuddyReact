@@ -1,0 +1,25 @@
+#cv {
+	width: 210mm;
+	min-height: 297mm;
+	margin: auto;
+	padding: 20mm;
+	background: white;
+	font-family: Inter, system-ui, sans-serif;
+}
+
+.header {
+	background: linear-gradient(135deg, #6c63ff, #00d4ff);
+	color: white;
+	padding: 2rem;
+	margin-bottom: 2rem;
+}
+
+h1,
+h2,
+h3 {
+	margin: 0 0 0.5rem 0;
+}
+
+section {
+	margin-bottom: 1.5rem;
+}
